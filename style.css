@@ -94,11 +94,19 @@ canvas {
 
 .message {
     font-size: 0.98rem;
-    line-height: 1.9;
+    line-height: 1.8;
     color: #f0f0f0;
     margin-bottom: 30px;
     font-weight: 300;
-    word-break: keep-all;
+    text-wrap: balance;
+}
+
+.message p {
+    margin-bottom: 12px;
+}
+
+.message p:last-child {
+    margin-bottom: 0;
 }
 
 .sender {
@@ -140,9 +148,17 @@ canvas {
         flex-direction: column;
     }
     .presenter-img {
-        width: 180px;
+        width: 160px;
         margin-bottom: -15px;
     }
-    .year { font-size: 3.5rem; }
-    .card { padding: 30px 20px; }
+    .year { 
+        font-size: 3.2rem; 
+    }
+    .card { 
+        padding: 25px 20px; 
+    }
+    .message {
+        font-size: 0.9rem;
+        line-height: 1.75;
+    }
 }
