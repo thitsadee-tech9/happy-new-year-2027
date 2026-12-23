@@ -75,6 +75,5 @@ function animate() {
     requestAnimationFrame(animate);
 }
 
-// จุดพลุทันทีเมื่อเปิดหน้าเว็บ
 setTimeout(() => createFirework(canvas.width / 2, canvas.height / 3), 300);
 animate();
